@@ -1,0 +1,11 @@
+# Never commit plugin configs — they can contain server IPs, passwords, webhook URLs
+*.json
+*.cfg
+*.db
+
+# Compiled Oxide plugins
+*.dll
+
+# OS noise
+.DS_Store
+Thumbs.db
